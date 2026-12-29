@@ -24,7 +24,6 @@ export const VIDEOS = {
   'ideo-hcd': { provider: 'yt', id: 'musmgKEPY2o', title: 'What is human-centered design?', who: 'IDEO.org', where: 'IDEO.org', len: '2 min', why: 'A two-minute explanation of the approach.' },
   'teller-failure': { provider: 'ted', slug: 'astro_teller_the_unexpected_benefit_of_celebrating_failure', yt: '2t13Rq4oc7A', title: 'The unexpected benefit of celebrating failure', who: 'Astro Teller', where: 'TED2016', len: '15 min', why: 'What it looks like when an organisation makes it safe to kill its own ideas early.' },
   'kelley-60min': { provider: 'yt', id: '_9TIspgTbLM', title: 'How to design breakthrough inventions', who: 'David Kelley with Charlie Rose', where: 'CBS 60 Minutes, 2013', len: '13 min', why: 'A tour of IDEO and the d.school, and the best short portrait of David Kelley.' },
-  'crash-course': { provider: 'yt', id: '-FzFk3E5nxM', title: 'Stanford design thinking virtual crash course', who: 'd.school crash course (recording)', where: 'YouTube', len: '80 min', why: 'The original facilitated video of the gift-giving project. Optional: the lesson on this page gives you the same lap in written form.' },
   'hill-collective': { provider: 'ted', slug: 'linda_hill_how_to_manage_for_collective_creativity', yt: 'ImmtTHYU5GQ', title: 'How to manage for collective creativity', who: 'Linda Hill', where: 'TEDxCambridge 2014', len: '17 min', why: 'What leaders of consistently innovative teams actually do.' },
 }
 

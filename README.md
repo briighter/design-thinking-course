@@ -60,13 +60,19 @@ The process and most methods come from the d.school's *An Introduction to Design
 The full list, with links, is in `src/data/sources.js` and on the Library page.
 
 Facts, numbers and quotations in lessons and case studies were checked against search results for the named
-sources while the site was written. The build environment could not open most external sites directly, so:
+sources while the site was written. What was checked directly, and what was not:
 
-- source links and video IDs were matched to titles through live search, not by loading each page;
-- photo URLs were derived from their Wikimedia Commons file names;
+- every `dschool.stanford.edu` link was opened and resolves, and the five modes and the CC BY-NC-SA 4.0 licence
+  were confirmed on the d.school's own Bootleg page;
+- every YouTube ID was confirmed to exist (its thumbnail loads); TED talks were matched by title and slug through
+  search, and no video was played end to end;
+- photographs were downloaded from Wikimedia Commons by `scripts/fetch-photos.mjs` (see `src/data/photos.local.json`
+  for the ones bundled in `public/photos/`); any photo not listed there is hot-linked and shows its caption,
+  credit and a link if it fails to load;
+- other source links (IDEO, books, press) were matched to titles through search, not by loading each page;
 - claims that could not be confirmed were dropped or are flagged in each case study's "Check the story" note.
 
-Before a public launch, click through the Library links, play each video once, and view the credits page.
+Before a public launch, click through the Library links and play each video once.
 
 ## Licence
 

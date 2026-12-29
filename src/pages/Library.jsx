@@ -10,7 +10,7 @@ const PLAYLISTS = [
   ['The big ideas', ['brown-think-big', 'brown-play', 'ideo-hcd', 'kelley-60min', 'seelig-creativity', 'wujec-toast']],
   ['Stories from the field', ['dietz-mri', 'chen-embrace', 'gebbia-trust', 'teller-failure', 'ideo-brainstorm']],
   ['Designing your life', ['burnett-life', 'odyssey-what', 'evans-prototyping', 'evans-life']],
-  ['Go deeper', ['burnett-needfinding', 'crash-course', 'hill-collective', 'jen-critique']],
+  ['Go deeper', ['burnett-needfinding', 'hill-collective', 'jen-critique']],
 ]
 
 export default function Library({ tab = 'watch' }) {
