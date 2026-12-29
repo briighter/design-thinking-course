@@ -1,0 +1,95 @@
+// Where everything in this course comes from. Links were confirmed through live search results
+// during the build (the build environment could not open the pages directly — see README).
+
+export const SOURCES = [
+  {
+    group: 'From the d.school itself',
+    note: 'The primary sources. Most d.school teaching material is published under Creative Commons BY-NC-SA licences: free to use and adapt, with credit, for non-commercial purposes.',
+    items: [
+      { t: 'An Introduction to Design Thinking: Process Guide', by: 'Hasso Plattner Institute of Design at Stanford', y: '2010', u: 'https://web.stanford.edu/~mshanks/MichaelShanks/files/509554.pdf', d: 'The six-page original: Empathize, Define, Ideate, Prototype, Test. The backbone of Stages 2–6. (PDF, Stanford-hosted copy.)' },
+      { t: 'Design Thinking Bootleg', by: 'Stanford d.school', y: '2018', u: 'https://dschool.stanford.edu/tools/design-thinking-bootleg', d: 'The d.school’s deck of method cards. Most tools in the Toolkit are adapted from it. CC BY-NC-SA 4.0.' },
+      { t: 'Bootcamp Bootleg', by: 'Stanford d.school', y: '2010', u: 'https://hpi.de/fileadmin/user_upload/fachgebiete/d-school/documents/01_GDTW-Files/bootcampbootleg2010.pdf', d: 'The earlier edition, with the seven mindsets and the five modes. CC BY-NC-SA 3.0. (PDF hosted by HPI Potsdam.)' },
+      { t: 'd.school Starter Kit', by: 'Stanford d.school', y: '', u: 'https://dschool.stanford.edu/tools/starter-kit', d: 'A complete facilitated introduction-to-design workshop. It replaced the older Virtual Crash Course.' },
+      { t: 'The Wallet Project and Gift-Giving Project', by: 'Stanford d.school', y: '', u: 'https://dschool.stanford.edu/tools/the-gift-giving-project', d: 'The original fast-paced, full-cycle exercise that our crash course lesson adapts, with printable worksheets and a facilitator guide.' },
+      { t: 'Let’s stop talking about THE design process', by: 'Carissa Carter, Stanford d.school', y: '2016', u: 'https://dschool.stanford.edu/stories/lets-stop-talking-about-the-design-process', d: 'The article that introduced the eight design abilities (Stage 9).' },
+      { t: '“How Might We” Questions', by: 'Stanford d.school', y: '', u: 'https://dschool.stanford.edu/tools/how-might-we-questions', d: 'The method card behind the HMW lesson.' },
+      { t: 'Design Tools for Creative Thinking (tools index)', by: 'Stanford d.school', y: '', u: 'https://dschool.stanford.edu/innovate/tools', d: 'Every tool the d.school currently shares. Go here next.' },
+      { t: 'Liberatory Design', by: 'National Equity Project and the d.school K12 Lab', y: '', u: 'https://www.liberatorydesign.com/', d: 'Mindsets and modes for equity-centred design practice, including “Notice” and “Reflect”.' },
+      { t: 'Creative Acts for Curious People', by: 'Sarah Stein Greenberg', y: '2021', u: 'https://dschool.stanford.edu/books', d: 'Eighty-plus d.school assignments in book form, from the school’s executive director. Ten Speed Press.' },
+    ],
+  },
+  {
+    group: 'IDEO and human-centred design',
+    items: [
+      { t: 'Design Thinking', by: 'Tim Brown, Harvard Business Review', y: 'June 2008', u: 'https://hbr.org/2008/06/design-thinking', d: 'The article that took the idea mainstream. Source of the Kaiser Permanente story.' },
+      { t: 'Design Thinking Defined', by: 'IDEO', y: '', u: 'https://designthinking.ideo.com/', d: 'IDEO’s own definition and FAQ.' },
+      { t: 'The Field Guide to Human-Centered Design', by: 'IDEO.org', y: '2015', u: 'https://www.designkit.org/resources/1.html', d: 'A free 192-page handbook of methods, with a social-impact slant.' },
+      { t: '7 Simple Rules of Brainstorming', by: 'IDEO U', y: '', u: 'https://www.ideou.com/blogs/inspiration/7-simple-rules-of-brainstorming', d: 'The seven rules, in IDEO’s words.' },
+      { t: 'Reclaim Your Creative Confidence', by: 'Tom Kelley and David Kelley, Harvard Business Review', y: 'December 2012', u: 'https://hbr.org/2012/12/reclaim-your-creative-confidence', d: 'The four fears, and Bandura’s guided mastery.' },
+      { t: 'The Secret Phrase Top Innovators Use', by: 'Warren Berger, HBR.org', y: '2012', u: 'https://hbr.org/2012/09/the-secret-phrase-top-innovato', d: 'Where “How might we” came from: Min Basadur at Procter & Gamble.' },
+      { t: 'The Double Diamond', by: 'UK Design Council', y: '2004', u: 'https://www.designcouncil.org.uk/resources/the-double-diamond/', d: 'A sibling model: discover, define, develop, deliver.' },
+    ],
+  },
+  {
+    group: 'Books worth owning',
+    items: [
+      { t: 'Creative Confidence', by: 'Tom Kelley and David Kelley', y: '2013', u: 'https://www.penguinrandomhouse.com/books/226533/creative-confidence-by-tom-kelley-and-david-kelley/', d: 'The book behind Stage 0. Start here.' },
+      { t: 'Designing Your Life', by: 'Bill Burnett and Dave Evans', y: '2016', u: 'https://designingyour.life/', d: 'The book behind Stage 8. The authors’ own worksheets are on their site.' },
+      { t: 'Change by Design', by: 'Tim Brown', y: '2009', u: 'https://designthinking.ideo.com/resources/change-by-design', d: 'Design thinking for organisations.' },
+      { t: 'The Art of Innovation', by: 'Tom Kelley', y: '2001', u: 'https://www.penguinrandomhouse.com/books/91121/the-art-of-innovation-by-kelley-tom/9780385499842', d: 'IDEO war stories: the shopping cart, the kids’ toothbrush.' },
+      { t: 'Sprint', by: 'Jake Knapp, John Zeratsky and Braden Kowitz', y: '2016', u: 'https://www.simonandschuster.com/books/Sprint/Jake-Knapp/9781501121746', d: 'The five-day version, from Google Ventures. Source of Crazy 8s as we use it.' },
+      { t: 'The Design of Everyday Things', by: 'Don Norman', y: '1988, revised 2013', u: 'https://jnd.org/the-design-of-everyday-things-revised-and-expanded/', d: 'Teaches you to see design everywhere. You will never look at a door the same way.' },
+      { t: 'The Mom Test', by: 'Rob Fitzpatrick', y: '2013', u: 'https://www.momtestbook.com/', d: 'How to ask customers questions they can’t lie to you about.' },
+    ],
+  },
+  {
+    group: 'The intellectual roots',
+    items: [
+      { t: 'The Sciences of the Artificial', by: 'Herbert A. Simon', y: '1969', u: 'https://mitpressbookstore.mit.edu/book/9780262537537', d: 'Design as changing existing situations into preferred ones.' },
+      { t: 'Dilemmas in a General Theory of Planning', by: 'Horst Rittel and Melvin Webber, Policy Sciences', y: '1973', u: 'https://link.springer.com/article/10.1007/BF01405730', d: 'The paper that named “wicked problems”.' },
+      { t: 'Experiences in Visual Thinking', by: 'Robert H. McKim', y: '1972', u: '', d: 'From the Stanford professor behind the 30 Circles exercise.' },
+      { t: 'Design Thinking', by: 'Peter G. Rowe', y: '1987', u: 'https://www.gsd.harvard.edu/publication/design-thinking-1', d: 'The first book with the phrase as its title (about architects and planners).' },
+      { t: 'Wicked Problems in Design Thinking', by: 'Richard Buchanan, Design Issues', y: '1992', u: 'https://doi.org/10.2307/1511637', d: 'Connects design thinking to wicked problems.' },
+    ],
+  },
+  {
+    group: 'Critiques you should read',
+    note: 'A Ph.D. knows the arguments against their own field. Stage 9 covers these.',
+    items: [
+      { t: 'Design Thinking is Bullsh*t', by: 'Natasha Jen, 99U Conference', y: '2017', u: 'https://vimeo.com/228126880', d: 'Where is the criticism? Where is the evidence?' },
+      { t: 'Design thinking was supposed to fix the world. Where did it go wrong?', by: 'Rebecca Ackermann, MIT Technology Review', y: '2023', u: 'https://www.technologyreview.com/2023/02/09/1067821/design-thinking-retrospective-what-went-wrong/', d: 'A balanced retrospective by a former IDEO designer.' },
+      { t: 'Design Thinking Is a Boondoggle', by: 'Lee Vinsel, Chronicle of Higher Education', y: '2018', u: 'https://www.chronicle.com/article/design-thinking-is-a-boondoggle/', d: 'The harshest academic critique.' },
+    ],
+  },
+]
+
+export const GLOSSARY = [
+  ['Analogous empathy', 'Learning about your challenge by studying a different setting that shares one important quality with it.'],
+  ['Bias toward action', 'Doing and making over thinking and meeting. One of the d.school mindsets.'],
+  ['Bodystorming', 'Brainstorming with your body: acting out a situation, with props, to get ideas and feel problems.'],
+  ['Concierge prototype', 'Delivering your service by hand to a few people before building anything.'],
+  ['Converge', 'To narrow down: choosing, synthesising, deciding.'],
+  ['Creative confidence', 'The belief that you can come up with new ideas and the courage to try them. The Kelley brothers’ term.'],
+  ['Desirability, feasibility, viability', 'The three lenses on any idea: do people want it, can it be done, can it sustain itself.'],
+  ['Diverge', 'To open up: gathering, exploring, generating many options.'],
+  ['Empathy map', 'A four-box canvas (say, do, think, feel) for unpacking what you learned about a person.'],
+  ['Extreme user', 'Someone at the edge of a behaviour, whose amplified needs reveal what everyone else feels faintly.'],
+  ['Fidelity', 'How finished a prototype looks and works. Low fidelity is rough and fast.'],
+  ['Gravity problem', 'A circumstance you cannot change. Not a problem to solve, but a fact to accept and design around.'],
+  ['Guided mastery', 'Albert Bandura’s method of building self-belief through a series of small, achievable steps.'],
+  ['How might we (HMW)', 'A short question that turns a problem into an invitation for ideas.'],
+  ['Insight', 'A non-obvious realisation about why people behave as they do, which opens up new solutions.'],
+  ['Iteration', 'Going round the cycle again with what you learned.'],
+  ['Mode', 'The d.school’s word for a phase of the process. “Mode” because you switch between them freely.'],
+  ['Need', 'Something a person is trying to do or feel. Written as a verb, never as a solution.'],
+  ['Odyssey plan', 'One of three alternative five-year sketches of your life, from Designing Your Life.'],
+  ['Point of view (POV)', 'Your reframed problem statement: user + need + insight.'],
+  ['Prototype', 'Anything a person can interact with that lets you learn. A sketch, a role-play, a cardboard box.'],
+  ['Radical collaboration', 'Working with people whose backgrounds differ sharply from your own.'],
+  ['Saturate and group', 'Covering a wall with everything you learned, then clustering it to find themes.'],
+  ['Stoke', 'A short physical or mental warm-up before creative work.'],
+  ['Synthesis', 'Making sense of research: turning observations into insight.'],
+  ['Wicked problem', 'A problem with no definitive formulation and no single right answer, where every attempt changes the problem.'],
+  ['Wizard of Oz', 'A prototype that looks automated but is secretly operated by a person.'],
+  ['Workaround', 'An improvised fix people invent to get round a problem. A reliable sign of an unmet need.'],
+]
